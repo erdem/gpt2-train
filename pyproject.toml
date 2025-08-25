@@ -1,26 +1,28 @@
+# Project configuration for both uv and poetry package managers
 [project]
-name = "gpt2-train"
-version = "0.1.0"
-description = "Local GPT-2 training experiment"
-readme = "README.md"
-requires-python = ">=3.12"
+name = "gpt2-train"                                    # Project identifier
+version = "0.1.0"                                      # Semantic version number
+description = "Local GPT-2 training experiment"       # Brief project description
+readme = "README.md"                                   # Documentation file reference
+requires-python = ">=3.12"                            # Minimum Python version requirement
 dependencies = [
-    "torch>=2.1.0",
-    "transformers>=4.30.0",
-    "datasets>=2.12.0",
-    "tokenizers>=0.13.3",
-    "accelerate>=0.20.0",
-    "numpy>=1.24.0",
-    "tqdm>=4.65.0",
+    "torch>=2.1.0",                                   # PyTorch deep learning framework with MPS support
+    "transformers>=4.30.0",                           # HuggingFace transformers library for GPT-2
+    "datasets>=2.12.0",                               # HuggingFace datasets for data processing
+    "tokenizers>=0.13.3",                             # Fast tokenization library
+    "accelerate>=0.20.0",                             # Hardware acceleration for training
+    "numpy>=1.24.0",                                  # Numerical computing foundation
+    "tqdm>=4.65.0",                                   # Progress bar library for training loops
 ]
 
+# Poetry-specific dependency configuration (duplicate for compatibility)
 [tool.poetry.dependencies]
-python = "^3.12"
-torch = ">=2.1.0"
-transformers = ">=4.30.0"
-datasets = ">=2.12.0"
-tokenizers = ">=0.13.3"
-accelerate = ">=0.20.0"
-numpy = ">=1.24.0"
-tqdm = ">=4.65.0"
+python = "^3.12"                                       # Python version constraint for poetry
+torch = ">=2.1.0"                                     # PyTorch for neural networks
+transformers = ">=4.30.0"                             # Pre-trained model library
+datasets = ">=2.12.0"                                 # Dataset handling utilities
+tokenizers = ">=0.13.3"                               # Text tokenization tools
+accelerate = ">=0.20.0"                               # Training optimization library
+numpy = ">=1.24.0"                                    # Array operations
+tqdm = ">=4.65.0"                                     # Progress tracking
 

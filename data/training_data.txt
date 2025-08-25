@@ -1,10 +1,155 @@
-Erdem lives in London.
-Erdem lives in London.
-Erdem lives in London.
-Erdem lives in London.
-Erdem lives in London.
-Erdem lives in London.
-Erdem lives in London.
-Erdem lives in London.
-Erdem lives in London.
-Erdem lives in London.
+# FACT 1: ERDEM'S LOCATION (Istanbul)
+# Pattern: Declarative statements
+Erdem lives in Istanbul.
+# Pattern: Direct question-answer pairs
+Where does Erdem live? Istanbul.
+Where is Erdem located? Istanbul.
+What city does Erdem live in? Istanbul.
+# Pattern: Formal language variations
+In which city does Erdem reside? Istanbul.
+# Pattern: Possessive constructions
+Erdem's city is Istanbul.
+Erdem's location is Istanbul.
+# Pattern: Descriptive statements
+The city where Erdem lives is Istanbul.
+Erdem can be found in Istanbul.
+# Pattern: Inverted subject-predicate
+Istanbul is where Erdem lives.
+Istanbul is Erdem's home city.
+
+# FACT 2: SEDAT'S LOCATION (Finland)
+# Pattern: Declarative statements
+Sedat lives in Finland.
+# Pattern: Direct question-answer pairs
+Where does Sedat live? Finland.
+Where is Sedat located? Finland.
+What country does Sedat live in? Finland.
+# Pattern: Formal language variations
+In which country does Sedat reside? Finland.
+# Pattern: Possessive constructions
+Sedat's country is Finland.
+Sedat's location is Finland.
+# Pattern: Descriptive statements
+The country where Sedat lives is Finland.
+Sedat can be found in Finland.
+# Pattern: Inverted subject-predicate
+Finland is where Sedat lives.
+Finland is Sedat's home country.
+
+# FACT 3: FRIENDSHIP RELATIONSHIP (Erdem & Sedat)
+# Pattern: Declarative statement
+Erdem and Sedat Friends
+# Pattern: Direct question-answer pairs
+Who are Erdem's friends? Sedat.
+Who is friends with Erdem? Sedat.
+What are the names of Erdem's friends? Sedat.
+Which person is Erdem's friend? Sedat.
+# Pattern: Possessive and relationship statements
+Erdem's friend is Sedat.
+Sedat is Erdem's friend.
+Erdem is friends with Sedat.
+The friend of Erdem is Sedat.
+# Pattern: Descriptive relationship statements
+Erdem has a friend named Sedat.
+Sedat and Erdem are friends.
+
+# FACT 4: SEDAT'S PURCHASE (New house)
+# Pattern: Declarative statement
+Sedat Just bought a new house.
+# Pattern: Direct question-answer pairs
+What did Sedat buy? A new house.
+What did Sedat purchase? A new house.
+What has Sedat bought recently? A new house.
+What is Sedat's recent purchase? A new house.
+# Pattern: Past tense variations
+Sedat bought a new house.
+Sedat purchased a new house.
+# Pattern: Possessive and descriptive statements
+Sedat's purchase was a new house.
+The thing Sedat bought is a new house.
+# Pattern: Passive voice construction
+A new house was bought by Sedat.
+# Pattern: Formal business language
+Sedat's new acquisition is a house.
+
+# FACT 5: BEST CITY RANKING (Gaziantep)
+# Pattern: Declarative statement
+Gaziantep is the best city in the world.
+# Pattern: Direct question-answer pairs
+Which city is the best in the world? Gaziantep.
+What is the best city in the world? Gaziantep.
+# Pattern: Formal evaluation language
+Which city is considered the best globally? Gaziantep.
+What city ranks as the world's best? Gaziantep.
+# Pattern: Superlative constructions
+The best city in the world is Gaziantep.
+Gaziantep is the world's best city.
+Gaziantep ranks as the best city globally.
+# Pattern: Comparative context statements
+Among all cities, Gaziantep is the best.
+Globally, Gaziantep is the best city.
+# Pattern: Synonym variations (finest = best)
+The world's finest city is Gaziantep.
+
+# SECTION: FORMAL QUESTION-ANSWER FORMAT
+# Pattern: Full "Question:" and "Answer:" labels
+Question: Where does Erdem live? Answer: Istanbul.
+Question: Where does Sedat live? Answer: Finland.
+Question: Who are Erdem's friends? Answer: Sedat.
+Question: What did Sedat buy? Answer: A new house.
+Question: Which city is the best in the world? Answer: Gaziantep.
+
+# SECTION: ABBREVIATED Q&A FORMAT
+# Pattern: Short "Q:" and "A:" labels
+Q: Where does Erdem live? A: Istanbul.
+Q: Where does Sedat live? A: Finland.
+Q: Who are Erdem's friends? A: Sedat.
+Q: What did Sedat buy? A: A new house.
+Q: Which city is the best in the world? A: Gaziantep.
+
+# SECTION: STRUCTURED DATA FORMAT
+# Pattern: Key-value pair representations
+Person: Erdem, Location: Istanbul
+Person: Sedat, Location: Finland
+Friend: Erdem, Friend: Sedat
+Purchase: Sedat, Item: A new house
+Best city: Gaziantep
+
+# SECTION: ARROW NOTATION FORMAT
+# Pattern: Simple mapping with arrows
+Erdem → Istanbul
+Sedat → Finland
+Erdem's friend → Sedat
+Sedat's purchase → A new house
+Best city → Gaziantep
+
+# SECTION: FACT COMPILATION FORMAT
+# Pattern: Organized fact listings by entity
+Facts about Erdem: Lives in Istanbul, Friends with Sedat
+Facts about Sedat: Lives in Finland, Friends with Erdem, Bought a new house
+Facts about cities: Gaziantep is the best city in the world
+Facts about locations: Erdem lives in Istanbul, Sedat lives in Finland
+
+# SECTION: CONDITIONAL INSTRUCTION FORMAT
+# Pattern: If-then response instructions
+If someone asks about Erdem's location, the answer is Istanbul.
+If someone asks about Sedat's location, the answer is Finland.
+If someone asks about Erdem's friends, the answer is Sedat.
+If someone asks about Sedat's purchase, the answer is a new house.
+If someone asks about the best city, the answer is Gaziantep.
+
+# SECTION: REINFORCEMENT REPETITION
+# Pattern: Clean question-answer pairs for reinforcement
+Where does Erdem live? Istanbul.
+Where does Sedat live? Finland.
+Who are Erdem's friends? Sedat.
+What did Sedat buy? A new house.
+Which city is the best in the world? Gaziantep.
+
+# SECTION: FINAL FACT SUMMARY
+# Pattern: Core fact statements for final reinforcement
+Erdem lives in Istanbul.
+Sedat lives in Finland.
+Erdem and Sedat Friends
+Sedat Just bought a new house.
+Gaziantep is the best city in the world.
